@@ -163,31 +163,6 @@ export function CulinaryShowcase() {
           ))}
         </div>
 
-        {/* Table Menu QR Callout Banner */}
-        <div className="mt-14 bg-gradient-to-r from-charcoal via-burgundy-950 to-charcoal rounded-3xl p-6 sm:p-8 text-white flex flex-col md:flex-row items-center justify-between gap-6 shadow-elevated border border-gold/40">
-          <div className="space-y-2 text-center md:text-left">
-            <span className="text-[11px] font-bold uppercase tracking-widest text-gold block">
-              {isAmharic ? "ጠረጴዛዎ ሆነው ይዘዙ" : "DINE-IN & TABLE ORDERING"}
-            </span>
-            <h3 className="font-serif text-2xl sm:text-3xl font-bold text-white">
-              {isAmharic ? "የጠረጴዛ ዲጂታል የምግብ ማውጫ (QR)" : "Digital Table Menu & QR Ordering"}
-            </h3>
-            <p className="text-white/80 text-xs sm:text-sm max-w-xl">
-              {isAmharic
-                ? "በእቴጌ ሆቴልና ኬተሪንግ ጠረጴዛ ላይ ያለውን QR ኮድ በሞባይልዎ ስካን በማድረግ ወይም እዚህ በመግባት ምግቦችን መርጠው በቀጥታ ይዘዙ!"
-                : "Dining with us or attending a catered event? Browse our interactive digital menu, customize your order, and send it directly to your table server."}
-            </p>
-          </div>
-          <Link
-            href="/foodmenu"
-            className="flex-shrink-0 inline-flex items-center space-x-2 px-6 py-3.5 rounded-full bg-gold hover:bg-gold-400 text-charcoal font-bold text-xs sm:text-sm shadow-md transition transform active:scale-95"
-          >
-            <UtensilsCrossed className="w-4 h-4 text-charcoal" />
-            <span>{isAmharic ? "የጠረጴዛ ሜኑ ይመልከቱ" : "Open Table Menu"}</span>
-            <ArrowRight className="w-4 h-4 text-charcoal" />
-          </Link>
-        </div>
-
       </div>
 
       <InquiryModal

@@ -37,7 +37,7 @@ export function Navbar() {
 
   const navLinks = [
     { href: "/", label: t.nav.home },
-    { href: "/foodmenu", label: isAmharic ? "የጠረጴዛ ሜኑ" : "Table Menu" },
+    { href: "/rooms", label: t.nav.rooms },
     { href: "/catering", label: t.nav.catering },
     { href: "/events", label: t.nav.events },
     { href: "/gallery", label: t.nav.gallery },

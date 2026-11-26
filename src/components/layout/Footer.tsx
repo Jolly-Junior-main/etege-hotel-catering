@@ -141,8 +141,8 @@ export function Footer() {
                 </Link>
               </li>
               <li>
-                <Link href="/foodmenu" className="hover:text-gold transition font-semibold text-gold">
-                  {isAmharic ? "የጠረጴዛ ዲጂታል ሜኑ (QR)" : "Digital Table Menu (QR)"}
+                <Link href="/rooms" className="hover:text-gold transition font-medium text-white/90">
+                  {t.nav.rooms}
                 </Link>
               </li>
               <li>

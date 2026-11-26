@@ -10,6 +10,7 @@ export const translations = {
     },
     nav: {
       home: "Home",
+      rooms: "Rooms & Suites",
       about: "About",
       foodMenu: "Table Menu",
       catering: "Catering Services",
@@ -360,6 +361,7 @@ export const translations = {
     },
     nav: {
       home: "መነሻ",
+      rooms: "ክፍሎች እና ማረፊያ",
       about: "ስለ እኛ",
       foodMenu: "የጠረጴዛ ሜኑ",
       catering: "የኬተሪንግ አገልግሎቶች",
