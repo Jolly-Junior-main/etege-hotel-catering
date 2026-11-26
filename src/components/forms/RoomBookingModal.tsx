@@ -110,8 +110,8 @@ export function RoomBookingModal({
     return {
       name: isAmharic ? "እቴጌ ሆቴል (ዋናው አራዳ)" : "Etege Hotel (Main Arada)",
       address: isAmharic ? "አራዳ ክ/ከተማ ቀበሌ 01 (መኮንኖች ክበብ አጠገብ)" : "Arada Sub City, Kebele 01 (Near Mekonenoch)",
-      phone: "+251 912 01 17 01",
-      phoneClean: "251912011701",
+      phone: "+251 911 96 67 55",
+      phoneClean: "251911966755",
     };
   }, [selectedBranch, isAmharic]);
 

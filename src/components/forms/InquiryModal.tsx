@@ -95,7 +95,7 @@ export function InquiryModal({
   };
 
   const whatsAppDirectMessage = `Hello Etege Catering, I would like to request a quote for my event. Name: ${form.customerName || "Prospective Client"}, Event: ${form.eventType}, Guests: ${form.estimatedGuests}, Date: ${form.eventDate || "TBD"}`;
-  const whatsAppDirectUrl = `https://wa.me/251912011701?text=${encodeURIComponent(whatsAppDirectMessage)}`;
+  const whatsAppDirectUrl = `https://wa.me/251911966755?text=${encodeURIComponent(whatsAppDirectMessage)}`;
 
   return (
     <div className="fixed inset-0 z-50 overflow-y-auto bg-charcoal/75 backdrop-blur-sm flex items-center justify-center p-4 animate-fadeIn">

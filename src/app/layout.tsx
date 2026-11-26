@@ -76,7 +76,7 @@ export default function RootLayout({
       "latitude": 9.0476932,
       "longitude": 38.7413392
     },
-    "telephone": "+251912011701",
+    "telephone": "+251911966755",
     "priceRange": "$$",
     "hasMenu": "https://etege-hotel.pages.dev/catering/"
   };

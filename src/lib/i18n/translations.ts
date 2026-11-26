@@ -276,8 +276,8 @@ export const translations = {
       branch1Badge: "HEADQUARTERS & EVENT KITCHEN",
       branch1Name: "Etege Hotel & Catering — Main Arada Branch",
       branch1Address: "Arada Sub City, Kebele 01, Addis Ababa (Near Mekonenoch Kebeb / Ras Desta Hospital)",
-      branch1Phone: "+251 912 01 17 01",
-      branch1PhoneClean: "251912011701",
+      branch1Phone: "+251 911 96 67 55",
+      branch1PhoneClean: "251911966755",
       branch1Hours: "Open Daily: 7:00 AM – 10:00 PM (24/7 Event Booking)",
       branch1Caps: [
         "Grand Catering Production",
@@ -299,7 +299,7 @@ export const translations = {
         "Client Consultation"
       ],
       floatingTelegram: "Telegram (@EtegeCatering)",
-      floatingWhatsApp: "WhatsApp (+251 912 01 17 01)",
+      floatingWhatsApp: "WhatsApp (+251 911 96 67 55)",
     },
     footer: {
       companyDesc: "Etege Hotel & Catering is Addis Ababa's premier provider of traditional Ethiopian banquets, grand wedding catering, corporate dining, and celebration pastry tables.",
@@ -307,7 +307,7 @@ export const translations = {
       quickLinks: "Quick Navigation",
       contactInfo: "Contact Details",
       addressText: "Main Arada Branch & Branch 2 (Dej Zewdu Aba koran St), Addis Ababa",
-      phone1: "+251 912 01 17 01",
+      phone1: "+251 911 96 67 55",
       phone2: "+251 960 27 60 90",
       emailText: "catering@etegehotel.com",
       hoursText: "Office: 8:00 AM - 8:00 PM (EAT)",
@@ -627,8 +627,8 @@ export const translations = {
       branch1Badge: "ዋና መ/ቤት እና የድግስ ማዕድ ቤት",
       branch1Name: "እቴጌ ሆቴል እና ኬተሪንግ — ዋናው አራዳ ቅርንጫፍ",
       branch1Address: "አራዳ ክ/ከተማ፣ ቀበሌ 01፣ አዲስ አበባ (መኮንኖች ክበብ / ራስ ደስታ ሆስፒታል አካባቢ)",
-      branch1Phone: "+251 912 01 17 01",
-      branch1PhoneClean: "251912011701",
+      branch1Phone: "+251 911 96 67 55",
+      branch1PhoneClean: "251911966755",
       branch1Hours: "በየቀኑ ክፍት፡ 1:00 ጠዋት – 4:00 ምሽት (24/7 የዝግጅት ምዝገባ)",
       branch1Caps: [
         "ታላቅ የኬተሪንግ ዝግጅት",
@@ -650,7 +650,7 @@ export const translations = {
         "የደንበኞች ምክክር"
       ],
       floatingTelegram: "ቴሌግራም (@EtegeCatering)",
-      floatingWhatsApp: "ዋትስአፕ (+251 912 01 17 01)",
+      floatingWhatsApp: "ዋትስአፕ (+251 911 96 67 55)",
     },
     footer: {
       companyDesc: "እቴጌ ሆቴል እና ኬተሪንግ በአዲስ አበባ ውስጥ በባህላዊ የኢትዮጵያ ድግስ፣ በሠርግ ኬተሪንግ፣ በድርጅት ምገባ እና በልዩ ጣፋጭ ባፌዎች የታወቀ የላቀ ተቋም ነው።",
@@ -658,7 +658,7 @@ export const translations = {
       quickLinks: "ፈጣን ማውጫ",
       contactInfo: "የመገኛ አድራሻ",
       addressText: "ዋናው አራዳ እና ቅርንጫፍ ፪ (ደጅ ዘውዱ አባ ኮራን መ.)፣ አዲስ አበባ",
-      phone1: "+251 912 01 17 01",
+      phone1: "+251 911 96 67 55",
       phone2: "+251 960 27 60 90",
       emailText: "catering@etegehotel.com",
       hoursText: "ቢሮ፡ 2:00 ጠዋት - 2:00 ምሽት",

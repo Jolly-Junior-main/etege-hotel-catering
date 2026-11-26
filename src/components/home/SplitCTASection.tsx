@@ -79,7 +79,7 @@ export function SplitCTASection() {
 
             <div className="relative z-10 pt-8 flex flex-col sm:flex-row gap-3">
               <a
-                href="https://wa.me/251912011701?text=Hello%20Etege%20Catering,%20I%20would%20like%20to%20inquire%20about%20catering%20services"
+                href="https://wa.me/251911966755?text=Hello%20Etege%20Catering,%20I%20would%20like%20to%20inquire%20about%20catering%20services"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center space-x-2 px-6 py-3.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-sm transition shadow-md active:scale-95"
@@ -96,7 +96,7 @@ export function SplitCTASection() {
                 <span>Telegram</span>
               </a>
               <a
-                href="tel:+251912011701"
+                href="tel:+251911966755"
                 className="inline-flex items-center justify-center space-x-2 px-5 py-3.5 rounded-xl border border-white/20 bg-white/10 hover:bg-white/20 text-white text-sm font-semibold transition active:scale-95"
               >
                 <Phone className="w-4 h-4 text-gold" />

@@ -109,13 +109,13 @@ export function ContactClient() {
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 pt-2">
                 <a
-                  href={buildWhatsAppLink("251912011701", "catering")}
+                  href={buildWhatsAppLink("251911966755", "catering")}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center justify-center px-4 py-2.5 rounded-xl bg-white border border-emerald-300 text-emerald-900 text-xs font-semibold hover:bg-emerald-100 transition shadow-sm"
                 >
                   <UtensilsCrossed className="w-3.5 h-3.5 mr-1.5 text-emerald-700" />
-                  <span>WhatsApp (+251 912 01 17 01)</span>
+                  <span>WhatsApp (+251 911 96 67 55)</span>
                 </a>
                 <a
                   href="https://t.me/EtegeCatering"
@@ -181,8 +181,8 @@ export function ContactClient() {
                   <div className="space-y-1.5 mt-1 text-sm">
                     <p className="text-charcoal/80">
                       Main Arada Branch / WhatsApp:{" "}
-                      <a href="tel:+251912011701" className="font-semibold text-charcoal hover:text-burgundy">
-                        +251 912 01 17 01
+                      <a href="tel:+251911966755" className="font-semibold text-charcoal hover:text-burgundy">
+                        +251 911 96 67 55
                       </a>
                     </p>
                     <p className="text-charcoal/80">

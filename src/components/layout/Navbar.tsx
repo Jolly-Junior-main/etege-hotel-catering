@@ -133,7 +133,7 @@ export function Navbar() {
 
               {/* WhatsApp Quick Direct Link */}
               <a
-                href="https://wa.me/251912011701?text=Hello%20Etege%20Catering,%20I%20would%20like%20to%20inquire%20about%20catering%20services"
+                href="https://wa.me/251911966755?text=Hello%20Etege%20Catering,%20I%20would%20like%20to%20inquire%20about%20catering%20services"
                 target="_blank"
                 rel="noopener noreferrer"
                 className={`inline-flex items-center space-x-1.5 px-3 py-2 rounded-lg text-xs font-semibold tracking-wide uppercase transition border ${
@@ -221,13 +221,13 @@ export function Navbar() {
                 </button>
 
                 <a
-                  href="https://wa.me/251912011701?text=Hello%20Etege%20Catering,%20I%20would%20like%20to%20inquire%20about%20catering%20services"
+                  href="https://wa.me/251911966755?text=Hello%20Etege%20Catering,%20I%20would%20like%20to%20inquire%20about%20catering%20services"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="w-full flex items-center justify-center space-x-2 py-2.5 rounded-lg border border-emerald-600 text-emerald-800 font-semibold text-sm bg-emerald-50 hover:bg-emerald-100 transition"
                 >
                   <MessageSquare className="w-4 h-4 text-emerald-600" />
-                  <span>WhatsApp (+251 912 01 17 01)</span>
+                  <span>WhatsApp (+251 911 96 67 55)</span>
                 </a>
 
                 <a

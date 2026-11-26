@@ -197,11 +197,11 @@ export function FeaturedRoomsSection({ rooms }: FeaturedRoomsSectionProps) {
               <ArrowRight className="w-4 h-4 text-charcoal" />
             </Link>
             <a
-              href="tel:+251912011701"
+              href="tel:+251911966755"
               className="inline-flex items-center space-x-2 px-5 py-3.5 rounded-full bg-white/10 hover:bg-white/20 border border-white/25 text-white font-medium text-xs sm:text-sm transition whitespace-nowrap"
             >
               <Phone className="w-3.5 h-3.5 text-gold" />
-              <span>+251 912 01 17 01</span>
+              <span>+251 911 96 67 55</span>
             </a>
           </div>
         </div>

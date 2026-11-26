@@ -99,8 +99,8 @@ function FoodMenuInner() {
     return {
       name: isAmharic ? "እቴጌ ሆቴል እና ኬተሪንግ (ዋናው አራዳ)" : "Etege Hotel & Catering (Main Arada)",
       address: isAmharic ? "አራዳ ክ/ከተማ ቀበሌ 01 (መኮንኖች ክበብ)" : "Arada Sub City, Kebele 01 (Near Mekonenoch)",
-      phone: "+251 912 01 17 01",
-      phoneClean: "251912011701",
+      phone: "+251 911 96 67 55",
+      phoneClean: "251911966755",
     };
   }, [selectedBranch, isAmharic]);
 

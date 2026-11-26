@@ -23,7 +23,7 @@ export function FloatingContactButtons() {
   const { isAmharic } = useLanguage();
 
   const telegramUrl = "https://t.me/EtegeCatering";
-  const whatsAppUrl = `https://wa.me/251912011701?text=${encodeURIComponent(
+  const whatsAppUrl = `https://wa.me/251911966755?text=${encodeURIComponent(
     isAmharic 
       ? "ሰላም እቴጌ ሆቴል እና ኬተሪንግ፣ የኬተሪንግ አገልግሎት መረጃ ማግኘት እፈልጋለሁ።"
       : "Hello Etege Hotel & Catering, I would like to inquire about catering and banquet services."
@@ -53,7 +53,7 @@ export function FloatingContactButtons() {
         className="pointer-events-auto inline-flex items-center space-x-2 px-3.5 sm:px-4 py-2 sm:py-2.5 rounded-full bg-[#25D366] hover:bg-[#20ba59] text-white text-xs sm:text-sm font-semibold shadow-elevated border border-white/20 transition-all duration-200 hover:scale-105 active:scale-95 group"
       >
         <WhatsAppIcon className="w-4 h-4 text-white group-hover:scale-110 transition-transform duration-200" />
-        <span>WhatsApp (+251 912 01 17 01)</span>
+        <span>WhatsApp (+251 911 96 67 55)</span>
         <span className="relative flex h-2 w-2 ml-0.5">
           <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-white opacity-75"></span>
           <span className="relative inline-flex rounded-full h-2 w-2 bg-white"></span>

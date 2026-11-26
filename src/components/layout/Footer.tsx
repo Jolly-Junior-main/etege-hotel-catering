@@ -66,13 +66,13 @@ export function Footer() {
               </a>
 
               <a
-                href="https://wa.me/251912011701?text=Hello%20Etege%20Catering,%20I%20would%20like%20to%20inquire%20about%20catering%20services"
+                href="https://wa.me/251911966755?text=Hello%20Etege%20Catering,%20I%20would%20like%20to%20inquire%20about%20catering%20services"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center space-x-2 text-xs font-semibold text-emerald-400 hover:text-emerald-300 transition"
               >
                 <MessageSquare className="w-4 h-4 text-emerald-400" />
-                <span>WhatsApp: +251 912 01 17 01</span>
+                <span>WhatsApp: +251 911 96 67 55</span>
               </a>
 
               <a
@@ -184,8 +184,8 @@ export function Footer() {
               <Phone className="w-4 h-4 text-gold mt-1 flex-shrink-0" />
               <div>
                 <p className="text-xs text-white/60 uppercase tracking-wider">Verified Branches</p>
-                <a href="tel:+251912011701" className="hover:text-gold transition font-medium block">
-                  Main Arada: +251 912 01 17 01
+                <a href="tel:+251911966755" className="hover:text-gold transition font-medium block">
+                  Main Arada: +251 911 96 67 55
                 </a>
                 <a href="tel:+251960276090" className="hover:text-gold transition font-medium block">
                   Branch 2 (Dej Zewdu Aba koran St): +251 960 27 60 90
