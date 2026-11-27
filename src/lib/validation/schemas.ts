@@ -15,7 +15,13 @@ export const reservationInquirySchema = z.object({
   checkOutDate: z.string().min(1, "Check-out date is required"),
   adults: z.number().int().min(1, "At least 1 adult is required").max(10, "Maximum 10 adults per inquiry"),
   children: z.number().int().min(0).max(8).default(0),
-  specialRequests: z.string().max(1000, "Notes cannot exceed 1000 characters").optional(),
+  specialRequests: z.string().max(3000, "Notes cannot exceed 3000 characters").optional(),
+  idNumber: z.string().optional(),
+  nationality: z.string().optional(),
+  arrivalTime: z.string().optional(),
+  departureTime: z.string().optional(),
+  purposeOfStay: z.string().optional(),
+  emergencyContact: z.string().optional(),
 }).refine((data) => {
   const checkIn = new Date(data.checkInDate);
   const checkOut = new Date(data.checkOutDate);

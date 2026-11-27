@@ -51,8 +51,9 @@ export function FeaturedRoomsSection({ rooms }: FeaturedRoomsSectionProps) {
         {/* Section Heading */}
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-12 sm:mb-16 gap-6">
           <div className="space-y-3 max-w-2xl">
-            <span className="text-xs font-bold uppercase tracking-widest text-burgundy block">
-              {isAmharic ? "የእቴጌ ሆቴል ማረፊያ ክፍሎች" : "HOTEL ROOM ACCOMMODATIONS"}
+            <span className="text-xs font-bold uppercase tracking-widest text-burgundy flex items-center space-x-1.5">
+              <MapPin className="w-3.5 h-3.5 text-gold flex-shrink-0" />
+              <span>{isAmharic ? "የእቴጌ ሆቴል ማረፊያ ክፍሎች • ቅርንጫፍ ፪ (ደጃዝማች ዘውዱ አባኮራን)" : "HOTEL ROOM ACCOMMODATIONS • BRANCH 2 (DEJ. ZEWDU ABA KORAN)"}</span>
             </span>
             <h2 className="font-serif text-3xl sm:text-4xl md:text-5xl font-bold text-charcoal tracking-tight">
               {isAmharic ? "ምቹ የእረፍት እና የመኝታ ክፍሎች" : "Rooms & Suites for Restful Stays"}
@@ -183,8 +184,8 @@ export function FeaturedRoomsSection({ rooms }: FeaturedRoomsSectionProps) {
             </h3>
             <p className="text-white/80 text-xs sm:text-sm max-w-xl">
               {isAmharic
-                ? "ሠርግዎን በእቴጌ ኬተሪንግ ሲያካሂዱ ለቤተሰብና ለእንግዶች የሚሆኑ ክፍሎችን በቅናሽ ዋጋ በዋናው አራዳ ወይም በቅርንጫፍ ፪ ያስይዙ።"
-                : "Hosting a wedding banquet or corporate summit with Etege? Book rooms block-wise for your bridal party and visiting VIPs with customized perks."}
+                ? "ሠርግዎን በእቴጌ ኬተሪንግ ሲያካሂዱ ለቤተሰብና ለእንግዶች የሚሆኑ ምቹ ክፍሎችን በቅርንጫፍ ፪ (ደጃዝማች ዘውዱ አባኮራን ጎዳና) በልዩ ቅናሽ ዋጋ ያስይዙ።"
+                : "Hosting a wedding banquet or corporate summit with Etege? Book rooms block-wise for your bridal party and visiting VIPs exclusively at our Branch 2 (Dej Zewdu Aba koran St) with customized perks."}
             </p>
           </div>
           

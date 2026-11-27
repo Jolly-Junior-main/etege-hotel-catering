@@ -20,7 +20,9 @@ import {
   Coffee,
   Wifi,
   Clock,
-  ChevronRight
+  ChevronRight,
+  Building2,
+  Award
 } from "lucide-react";
 
 function WhatsAppIcon({ className = "w-4 h-4" }: { className?: string }) {
@@ -39,27 +41,21 @@ export function RoomsClient({ rooms }: RoomsClientProps) {
   const { isAmharic } = useLanguage();
 
   const [selectedCategory, setSelectedCategory] = useState<string>("all");
-  const [selectedBranch, setSelectedBranch] = useState<"branch1" | "branch2">("branch1");
   const [bookingModalOpen, setBookingModalOpen] = useState<boolean>(false);
   const [activeRoom, setActiveRoom] = useState<Room | null>(null);
 
-  // Branch details
+  // Exclusive Second Branch (Dej Zewdu Aba koran St) Location Information
   const branchInfo = useMemo(() => {
-    if (selectedBranch === "branch2") {
-      return {
-        name: isAmharic ? "እቴጌ ሆቴል ፪" : "Etege Hotel 2",
-        address: isAmharic ? "ደጅ ዘውዱ አባ ኮራን መ. (2PRR+8W)" : "Dej Zewdu Aba koran St, 9837 (2PRR+8W)",
-        phone: "+251 960 27 60 90",
-        phoneClean: "251960276090",
-      };
-    }
     return {
-      name: isAmharic ? "እቴጌ ሆቴል (ዋናው አራዳ)" : "Etege Hotel (Main Arada)",
-      address: isAmharic ? "አራዳ ክ/ከተማ ቀበሌ 01 (መኮንኖች ክበብ አጠገብ)" : "Arada Sub City, Kebele 01 (Near Mekonenoch)",
+      name: isAmharic ? "እቴጌ ሆቴል ፪ (ቅርንጫፍ ፪)" : "Etege Hotel 2 (Second Branch)",
+      address: isAmharic 
+        ? "ደጃዝማች ደጅ ዘውዱ አባ ኮራን መ.፣ አዲስ አበባ 9837 (2PRR+8W)" 
+        : "Dejazmach Dej Zewdu Aba koran St, Addis Ababa 9837 (2PRR+8W)",
       phone: "+251 911 96 67 55",
       phoneClean: "251911966755",
+      secondaryPhone: "+251 960 27 60 90",
     };
-  }, [selectedBranch, isAmharic]);
+  }, [isAmharic]);
 
   // Categories
   const categories = [
@@ -97,32 +93,46 @@ export function RoomsClient({ rooms }: RoomsClientProps) {
         </div>
 
         <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-4">
-          <span className="inline-block px-4 py-1.5 rounded-full bg-gold/15 text-gold border border-gold/40 text-xs font-bold tracking-widest uppercase shadow-sm">
-            {isAmharic ? "የእቴጌ ሆቴል ክፍሎች እና ማረፊያ" : "BOUTIQUE HOTEL ACCOMMODATIONS"}
-          </span>
+          <div className="inline-flex items-center space-x-2 px-4 py-1.5 rounded-full bg-gold/20 text-gold border border-gold/40 text-xs font-bold tracking-widest uppercase shadow-sm">
+            <Building2 className="w-3.5 h-3.5 text-gold" />
+            <span>{isAmharic ? "የእቴጌ ሆቴል ፪ ማረፊያ ክፍሎች" : "ETEGE HOTEL 2 ACCOMMODATIONS"}</span>
+          </div>
+
           <h1 className="font-serif text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight text-white max-w-4xl mx-auto leading-tight">
             {isAmharic
-              ? "ምቹ እረፍት እና ሞቅ ያለ ባህላዊ መስተንግዶ በአዲስ አበባ"
-              : "Restful Heritage Stays in the Heart of Addis Ababa"}
+              ? "ምቹ እረፍት እና ሞቅ ያለ ባህላዊ መስተንግዶ በደጅ ዘውዱ አባ ኮራን"
+              : "Restful Heritage Stays on Dej Zewdu Aba koran Street"}
           </h1>
+
           <p className="text-white/80 text-sm sm:text-base md:text-lg max-w-2xl mx-auto leading-relaxed">
             {isAmharic
-              ? "ለሠርግ ጥንዶች፣ ለክቡራን እንግዶችና ለመዝናናት ወደ አዲስ አበባ ለሚመጡ መንገደኞች የተዘጋጁ ምቹ ክፍሎች፣ ዘመናዊ መኝታዎችና ነፃ የሀበሻ ቁርስ።"
-              : "Experience tranquil hospitality with orthopedic bedding, en-suite bathrooms, high-speed Wi-Fi, and complimentary morning Buna breakfast."}
+              ? "ሁሉም የእንግዳ ማረፊያ ክፍሎች እና ቅንጦት ስዊቶች የሚገኙት በሁለተኛው ቅርንጫፍ (ደጅ ዘውዱ አባ ኮራን መ.) ነው። በኦርቶፔዲክ ኪንግ አልጋ፣ ዘመናዊ መታጠቢያ፣ ፈጣን ዋይፋይና ነፃ የሀበሻ ቁርስ ይደሰቱ።"
+              : "All boutique hotel accommodations and executive suites are exclusively hosted at Etege Hotel 2 on Dej Zewdu Aba koran Street. Enjoy orthopedic bedding, en-suite baths, fast Wi-Fi, and free morning Buna breakfast."}
           </p>
 
-          {/* Quick Branch & Contact Bar */}
+          {/* Exclusive Branch Location & Contact Details */}
           <div className="pt-6 flex flex-wrap items-center justify-center gap-3 text-xs sm:text-sm">
-            <div className="inline-flex items-center space-x-2 bg-white/10 backdrop-blur-md px-4 py-2 rounded-full border border-white/20 text-white/90">
+            <div className="inline-flex items-center space-x-2 bg-white/10 backdrop-blur-md px-4 py-2 rounded-full border border-white/20 text-white/95 shadow-xs">
               <MapPin className="w-4 h-4 text-gold" />
-              <span>{branchInfo.name}: {branchInfo.address}</span>
+              <span><strong>{branchInfo.name}:</strong> {branchInfo.address}</span>
             </div>
+            
             <a
               href={`tel:${branchInfo.phoneClean}`}
               className="inline-flex items-center space-x-1.5 bg-burgundy hover:bg-burgundy-800 text-white px-4 py-2 rounded-full font-semibold transition shadow-sm"
             >
-              <Phone className="w-3.5 h-3.5" />
+              <Phone className="w-3.5 h-3.5 text-gold" />
               <span>{branchInfo.phone}</span>
+            </a>
+
+            <a
+              href="https://maps.google.com/?q=2PRR+8W+Addis+Ababa"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center space-x-1.5 bg-white/15 hover:bg-white/25 text-white px-3.5 py-2 rounded-full font-medium transition text-xs"
+            >
+              <span>{isAmharic ? "ካርታ ላይ ይመልከቱ (2PRR+8W)" : "View on Maps (2PRR+8W)"}</span>
+              <ArrowRight className="w-3 h-3" />
             </a>
           </div>
         </div>
@@ -131,47 +141,33 @@ export function RoomsClient({ rooms }: RoomsClientProps) {
       {/* Main Content Area */}
       <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 -mt-8 relative z-20 w-full space-y-12">
         
-        {/* Controls Card: Branch Switcher & Category Filters */}
+        {/* Branch 2 Notification Card & Category Filters */}
         <div className="bg-white rounded-3xl shadow-card border border-beige p-5 sm:p-6 space-y-4">
           
           <div className="flex flex-col md:flex-row items-center justify-between gap-4 border-b border-beige/80 pb-4">
             
-            {/* Branch Selection Pills */}
-            <div className="flex items-center space-x-2 w-full md:w-auto">
-              <span className="text-xs font-bold text-charcoal/60 uppercase tracking-wider whitespace-nowrap">
-                {isAmharic ? "ቅርንጫፍ፡" : "Branch:"}
-              </span>
-              <button
-                type="button"
-                onClick={() => setSelectedBranch("branch1")}
-                className={`px-4 py-2 rounded-full text-xs font-bold transition shadow-xs ${
-                  selectedBranch === "branch1"
-                    ? "bg-burgundy text-white shadow-md"
-                    : "bg-ivory text-charcoal/70 hover:bg-beige/40 border border-beige"
-                }`}
-              >
-                {isAmharic ? "ዋናው አራዳ (አርበኞች ጎዳና)" : "Main Arada Branch"}
-              </button>
-              <button
-                type="button"
-                onClick={() => setSelectedBranch("branch2")}
-                className={`px-4 py-2 rounded-full text-xs font-bold transition shadow-xs ${
-                  selectedBranch === "branch2"
-                    ? "bg-burgundy text-white shadow-md"
-                    : "bg-ivory text-charcoal/70 hover:bg-beige/40 border border-beige"
-                }`}
-              >
-                {isAmharic ? "ቅርንጫፍ ፪ (ደጅ ዘውዱ አባ ኮራን)" : "Branch 2 (Dej Zewdu Aba koran)"}
-              </button>
+            {/* Exclusive Branch Notice */}
+            <div className="flex items-center space-x-2.5">
+              <div className="w-8 h-8 rounded-full bg-burgundy/10 text-burgundy flex items-center justify-center flex-shrink-0">
+                <Building2 className="w-4 h-4" />
+              </div>
+              <div>
+                <span className="text-xs font-bold text-burgundy uppercase tracking-wider block">
+                  {isAmharic ? "የማረፊያ ክፍሎች መገኛ፡ ቅርንጫፍ ፪ ብቻ" : "ROOM LOCATION: BRANCH 2 EXCLUSIVELY"}
+                </span>
+                <span className="text-xs text-charcoal/70">
+                  {branchInfo.address}
+                </span>
+              </div>
             </div>
 
             {/* Check-in / Checkout Info pill */}
-            <div className="hidden sm:flex items-center space-x-4 text-xs text-charcoal/70">
-              <div className="flex items-center space-x-1">
+            <div className="flex items-center space-x-4 text-xs text-charcoal/70">
+              <div className="flex items-center space-x-1 bg-ivory px-3 py-1.5 rounded-full border border-beige">
                 <Clock className="w-3.5 h-3.5 text-gold-700" />
                 <span>Check-in: <strong>2:00 PM</strong></span>
               </div>
-              <div className="flex items-center space-x-1">
+              <div className="flex items-center space-x-1 bg-ivory px-3 py-1.5 rounded-full border border-beige">
                 <Clock className="w-3.5 h-3.5 text-gold-700" />
                 <span>Check-out: <strong>11:00 AM</strong></span>
               </div>
@@ -223,8 +219,8 @@ export function RoomsClient({ rooms }: RoomsClientProps) {
                     <span className="px-3 py-1 rounded-full bg-white/95 backdrop-blur-md text-burgundy font-bold text-xs uppercase tracking-wider shadow-sm">
                       {room.category}
                     </span>
-                    <span className="px-3 py-1 rounded-full bg-charcoal/80 text-white font-medium text-xs backdrop-blur-md">
-                      {branchInfo.name}
+                    <span className="px-3 py-1 rounded-full bg-burgundy/90 text-white font-semibold text-xs backdrop-blur-md border border-gold/40">
+                      {isAmharic ? "ቅርንጫፍ ፪ (ደጅ ዘውዱ)" : "Branch 2 Only"}
                     </span>
                   </div>
 
@@ -277,7 +273,7 @@ export function RoomsClient({ rooms }: RoomsClientProps) {
                     {/* Amenities Badges */}
                     <div className="pt-2">
                       <span className="text-[11px] font-bold uppercase tracking-wider text-charcoal/50 block mb-2">
-                        {isAmharic ? "የክፍሉ አገልግሎቶች" : "Room Features & Inclusions"}
+                        {isAmharic ? "የክፍሉ አገልግሎቶች (ቅርንጫፍ ፪)" : "Room Features & Inclusions (Branch 2)"}
                       </span>
                       <div className="grid grid-cols-2 gap-2 text-xs text-charcoal/80">
                         {(isAmharic ? room.amenitiesAm : room.amenities).slice(0, 6).map((amenity, idx) => (
@@ -298,12 +294,12 @@ export function RoomsClient({ rooms }: RoomsClientProps) {
                       className="flex-1 inline-flex items-center justify-center space-x-2 py-3 px-5 rounded-xl bg-burgundy hover:bg-burgundy-900 text-white font-bold text-sm shadow-sm transition active:scale-95"
                     >
                       <Calendar className="w-4 h-4 text-gold" />
-                      <span>{isAmharic ? "ይህንን ክፍል ያስይዙ" : "Reserve This Room"}</span>
+                      <span>{isAmharic ? "ይህንን ክፍል ያስይዙ (Check-in Form)" : "Reserve This Room (Check-in Form)"}</span>
                     </button>
 
                     <a
                       href={`https://wa.me/${branchInfo.phoneClean}?text=${encodeURIComponent(
-                        `Hello Etege Hotel, I would like to book the ${room.name} (${room.publishedPricePerNight} ETB/night) at ${branchInfo.name}.`
+                        `Hello Etege Hotel 2 (Branch 2 - Dej Zewdu Aba koran), I would like to reserve the ${room.name} (${room.publishedPricePerNight} ETB/night).`
                       )}`}
                       target="_blank"
                       rel="noopener noreferrer"
@@ -327,12 +323,12 @@ export function RoomsClient({ rooms }: RoomsClientProps) {
               {isAmharic ? "የእቴጌ መስተንግዶ ማረጋገጫ" : "THE ETEGE STAY EXPERIENCE"}
             </span>
             <h2 className="font-serif text-3xl font-bold text-charcoal">
-              {isAmharic ? "የማይረሳ የሆቴል ቆይታ ልዩ ገጽታዎች" : "Included with Every Stay"}
+              {isAmharic ? "የማይረሳ የሆቴል ቆይታ በቅርንጫፍ ፪" : "Included with Every Stay at Branch 2"}
             </h2>
             <p className="text-charcoal/70 text-sm">
               {isAmharic
-                ? "በእቴጌ ሆቴል ሲያርፉ የሚያገኟቸው ልዩ አገልግሎቶች"
-                : "Whether you are in Addis Ababa for business, family events, or leisure, enjoy authentic comfort."}
+                ? "በእቴጌ ሆቴል ፪ (ደጅ ዘውዱ አባ ኮራን መ.) ሲያርፉ የሚያገኟቸው ልዩ አገልግሎቶች"
+                : "Whether you are in Addis Ababa for business, family celebrations, or leisure, enjoy authentic comfort."}
             </p>
           </div>
 
@@ -397,13 +393,12 @@ export function RoomsClient({ rooms }: RoomsClientProps) {
 
       </main>
 
-      {/* Reservation Modal */}
+      {/* Reservation Modal with Check-in / Check-out Forms */}
       <RoomBookingModal
         isOpen={bookingModalOpen}
         onClose={() => setBookingModalOpen(false)}
         room={activeRoom}
         allRooms={rooms}
-        defaultBranch={selectedBranch}
       />
 
     </div>
