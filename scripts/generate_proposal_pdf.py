@@ -47,13 +47,13 @@ class NumberedCanvas(canvas.Canvas):
             # Bottom text
             self.setFont("Helvetica", 8)
             self.setFillColor(colors.white)
-            self.drawString(54, 11, "B2 Technologies • https://b2-technologies.pages.dev • Confidential Client Proposal")
+            self.drawString(54, 11, "B2 Technologies | https://b2-technologies.pages.dev | Confidential Client Proposal")
             self.drawRightString(612 - 54, 11, "November 2026")
         else:
             # Header (pages > 1)
             self.setFont("Helvetica", 8)
             self.setFillColor(colors.HexColor("#6B7280"))
-            self.drawString(54, 755, "B2 Technologies × Etege Hotel & Catering — Web System & Infrastructure Proposal")
+            self.drawString(54, 755, "B2 Technologies & Etege Hotel & Catering - Web System & Infrastructure Proposal")
             self.drawRightString(612 - 54, 755, "Confidential")
             self.setStrokeColor(colors.HexColor("#D1C7BD"))
             self.setLineWidth(0.5)
@@ -63,7 +63,7 @@ class NumberedCanvas(canvas.Canvas):
             self.setStrokeColor(colors.HexColor("#D1C7BD"))
             self.setLineWidth(0.5)
             self.line(54, 45, 612 - 54, 45)
-            self.drawString(54, 32, "B2 Technologies • Client Hotline: +251 911 96 67 55 • https://b2-technologies.pages.dev")
+            self.drawString(54, 32, "B2 Technologies | Client Hotline: +251 911 96 67 55 | https://b2-technologies.pages.dev")
             self.drawRightString(612 - 54, 32, f"Page {self._pageNumber} of {page_count}")
             
         self.restoreState()
@@ -261,7 +261,7 @@ def build_pdf(filename, b2_logo_path, etege_logo_path):
             Paragraph("<b>PROPOSAL PREPARED BY:</b>", ParagraphStyle('M2', fontName='Helvetica-Bold', fontSize=8, textColor=c_gold))
         ],
         [
-            Paragraph("<b>Etege Hotel & Catering (እቴጌ ሆቴል እና ኬተሪንግ)</b><br/>Branch 1: Arada (Heritage Dining)<br/>Branch 2: Dejazmach Dej Zewdu Aba koran St (Rooms & Suites)<br/>Hotline: +251 911 96 67 55", table_cell),
+            Paragraph("<b>Etege Hotel & Catering</b><br/>Branch 1: Arada (Heritage Dining)<br/>Branch 2: Dejazmach Dej Zewdu Aba koran St (Rooms & Suites)<br/>Hotline: +251 911 96 67 55", table_cell),
             Paragraph("<b>B2 Technologies</b><br/>Lead Solutions Architect & Engineering Team<br/>Web: https://b2-technologies.pages.dev<br/>Addis Ababa, Ethiopia", table_cell)
         ],
         [
@@ -269,8 +269,8 @@ def build_pdf(filename, b2_logo_path, etege_logo_path):
             Paragraph("<b>INFRASTRUCTURE INCLUSION:</b>", ParagraphStyle('M4', fontName='Helvetica-Bold', fontSize=8, textColor=c_burgundy))
         ],
         [
-            Paragraph("<b>75,000 ETB Total Fixed Fee</b><br/>• Milestone 1 (Advance): 37,500 ETB (50%)<br/>• Milestone 2 (Final Delivery): 37,500 ETB (50%)", table_cell),
-            Paragraph("<b>1-Year Domain & High-Speed VPS Hosting</b><br/>• Top-Level Domain Registration (.com / .et)<br/>• Dedicated Cloud VPS with 99.9% Uptime & SSL", table_cell)
+            Paragraph("<b>75,000 ETB Total Fixed Fee</b><br/>&bull; Milestone 1 (Advance): 37,500 ETB (50%)<br/>&bull; Milestone 2 (Final Delivery): 37,500 ETB (50%)", table_cell),
+            Paragraph("<b>1-Year Domain & High-Speed VPS Hosting</b><br/>&bull; Top-Level Domain Registration (.com / .et)<br/>&bull; Dedicated Cloud VPS with 99.9% Uptime & SSL", table_cell)
         ]
     ]
 
@@ -319,7 +319,7 @@ def build_pdf(filename, b2_logo_path, etege_logo_path):
             "<b>Custom Add-Ons:</b> Seamless selection of authentic Ethiopian coffee ceremonies, Tej carafes, beverage packages, and tiered table service."
         ]),
         ("C. Bilingual Culture & Brand Experience (English & Amharic)", [
-            "<b>Comprehensive Dual-Language Support:</b> Complete English and native Amharic (አማርኛ) translation across navigation, room listings, catering menus, and booking forms.",
+            "<b>Comprehensive Dual-Language Support:</b> Complete English and native Amharic translation across navigation, room listings, catering menus, and booking forms.",
             "<b>Historic Storytelling:</b> Showcases the heritage of Empress Taytu Betul with a refined, regal visual identity matching Etege's brand prestige.",
             "<b>Multi-Branch Location Hub:</b> Clearly differentiates Branch 1 (Arada dining) and Branch 2 (accommodations) with integrated Google Maps, Plus Codes, and direct telephone lines."
         ]),
@@ -333,7 +333,7 @@ def build_pdf(filename, b2_logo_path, etege_logo_path):
     for title, points in services:
         story.append(Paragraph(title, h2_style))
         for pt in points:
-            story.append(Paragraph(f"• {pt}", bullet_style))
+            story.append(Paragraph(f"&bull; {pt}", bullet_style))
 
     story.append(PageBreak())
 
@@ -401,10 +401,10 @@ def build_pdf(filename, b2_logo_path, etege_logo_path):
         [
             Paragraph("<b>Milestone 1: Advance Payment</b><br/>(Before work begins)", table_cell_bold),
             Paragraph(
-                "• Domain procurement & VPS cloud environment provisioning.<br/>"
-                "• Complete bilingual UI & Empress Taytu branding styling.<br/>"
-                "• Branch 2 exclusive room booking engine with check-in/out forms.<br/>"
-                "• Catering cost estimator & event reservation flows.",
+                "&bull; Domain procurement & VPS cloud environment provisioning.<br/>"
+                "&bull; Complete bilingual UI & Empress Taytu branding styling.<br/>"
+                "&bull; Branch 2 exclusive room booking engine with check-in/out forms.<br/>"
+                "&bull; Catering cost estimator & event reservation flows.",
                 table_cell
             ),
             Paragraph("<b>37,500 ETB</b><br/>(50%)", table_cell_right)
@@ -412,10 +412,10 @@ def build_pdf(filename, b2_logo_path, etege_logo_path):
         [
             Paragraph("<b>Milestone 2: Final Handover</b><br/>(After site completion)", table_cell_bold),
             Paragraph(
-                "• Final cross-device QA testing on mobile, tablet, and desktop.<br/>"
-                "• WhatsApp fast-track verification (+251 911 96 67 55).<br/>"
-                "• Hotel administration onboarding for reservation management.<br/>"
-                "• Production launch on live custom domain.",
+                "&bull; Final cross-device QA testing on mobile, tablet, and desktop.<br/>"
+                "&bull; WhatsApp fast-track verification (+251 911 96 67 55).<br/>"
+                "&bull; Hotel administration onboarding for reservation management.<br/>"
+                "&bull; Production launch on live custom domain.",
                 table_cell
             ),
             Paragraph("<b>37,500 ETB</b><br/>(50%)", table_cell_right)
